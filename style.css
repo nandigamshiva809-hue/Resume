@@ -1,0 +1,280 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    min-height:100vh;
+    padding:30px;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    border-radius:25px;
+    overflow:hidden;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(20px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* LEFT SECTION */
+
+.left-section{
+    width:35%;
+    background:#0f172a;
+    color:white;
+    padding:35px;
+}
+
+.profile{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.profile img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid #38bdf8;
+    box-shadow:0 0 30px #38bdf8;
+    margin-bottom:15px;
+}
+
+.profile h1{
+    font-size:35px;
+}
+
+.profile h3{
+    color:#38bdf8;
+    margin-top:5px;
+    font-weight:400;
+}
+
+/* SOCIAL ICONS */
+
+.social-icons{
+    margin-top:20px;
+}
+
+.social-icons i{
+    font-size:22px;
+    margin:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.social-icons i:hover{
+    color:#38bdf8;
+    transform:scale(1.3);
+}
+
+/* CONTACT */
+
+.contact,
+.skills{
+    margin-bottom:35px;
+}
+
+.contact h2,
+.skills h2{
+    color:#38bdf8;
+    margin-bottom:20px;
+    border-bottom:2px solid #38bdf8;
+    padding-bottom:8px;
+}
+
+.contact p{
+    margin:15px 0;
+    font-size:15px;
+}
+
+.contact i{
+    color:#38bdf8;
+    margin-right:10px;
+}
+
+/* SKILLS */
+
+.skill{
+    margin-bottom:18px;
+}
+
+.skill span{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.skill i{
+    color:#38bdf8;
+}
+
+.progress{
+    width:100%;
+    height:10px;
+    background:#334155;
+    border-radius:20px;
+    margin-top:8px;
+    overflow:hidden;
+}
+
+.progress div{
+    height:100%;
+    border-radius:20px;
+    background:linear-gradient(to right,#38bdf8,#0ea5e9);
+}
+
+.html{
+    width:95%;
+}
+
+.css{
+    width:90%;
+}
+
+.js{
+    width:80%;
+}
+
+.python{
+    width:85%;
+}
+
+.sql{
+    width:75%;
+}
+
+/* RIGHT SECTION */
+
+.right-section{
+    width:65%;
+    padding:40px;
+    color:white;
+}
+
+/* BANNER */
+
+.banner{
+    background:linear-gradient(to right,#38bdf8,#0ea5e9);
+    padding:30px;
+    border-radius:20px;
+    margin-bottom:35px;
+    color:black;
+    box-shadow:0 10px 25px rgba(56,189,248,0.4);
+}
+
+.banner h1{
+    font-size:40px;
+}
+
+.banner p{
+    margin-top:10px;
+    font-weight:500;
+}
+
+/* SECTIONS */
+
+section{
+    margin-bottom:35px;
+}
+
+section h2{
+    color:#38bdf8;
+    margin-bottom:18px;
+    font-size:28px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:18px;
+    line-height:1.8;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* TIMELINE */
+
+.timeline-box{
+    background:rgba(255,255,255,0.08);
+    padding:20px;
+    margin-bottom:15px;
+    border-left:5px solid #38bdf8;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.timeline-box:hover{
+    transform:translateX(10px);
+}
+
+/* PROJECTS */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 20px rgba(56,189,248,0.4);
+}
+
+.project-card i{
+    font-size:35px;
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.project-card h3{
+    margin-bottom:10px;
+}
+
+/* BUTTON */
+
+button{
+    background:linear-gradient(to right,#38bdf8,#0ea5e9);
+    color:black;
+    border:none;
+    padding:15px 35px;
+    border-radius:40px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 20px #38bdf8;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .left-section,
+    .right-section{
+        width:100%;
+    }
+
+}
